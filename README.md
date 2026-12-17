@@ -4,7 +4,7 @@
 
 ## Culinary Carnage
 
-![CulinaryCarnage] (https://github.com/9704066/gameDev/blob/main/images/submarinegame.png?raw=true)
+![CulinaryCarnage](https://github.com/9704066/gameDev/blob/main/images/culinaryCarnageGameplay.png?raw=true)
 [Link to Repository](https://github.com/MarcoD-byte/culinarycarnage)
 
 ## Submarine Game
